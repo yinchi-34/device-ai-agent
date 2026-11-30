@@ -7,7 +7,7 @@ __pycache__/
 .idea/
 *.egg-info/
 
-/docs
-
-# Internal design docs (kept local only)
-docs/
+# Internal design docs (kept local only), except reviewed specs
+/docs/*
+!/docs/specs/
+/*/**/docs/
