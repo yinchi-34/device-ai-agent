@@ -35,6 +35,12 @@ Do not open a PR unless explicitly requested.
 - **TDD**: Write failing tests covering both acceptance criteria and adversarial/boundary cases first, verify RED, implement minimally, verify GREEN.
 - **Commits**: Commit after each completed task when commits are supported by the environment.
 
+## Writing & commit style
+
+- **Formal technical prose**: All commit messages, pull request titles/descriptions, requirement specs (`docs/specs/*`), user/developer guides (`README*`, `DEVELOPMENT*`, `DEPLOYMENT*`), and code comments must use concise, objective, formal written language (中文须使用规范书面技术用语，英文须使用正式技术文体).
+- **No colloquialisms**: Do not use conversational, informal, or rhetorical phrasing (for example, avoid colloquial Chinese expressions such as “打底”, “兜着”, “没人管”, “算卡住”, “造一套”, “啃完”, and informal English expressions such as “was thrown away”, “left forever”, “get past the check”, “hopes nothing was mistyped”).
+- **Conventional Commits**: Format commit subjects as `<type>(<optional-scope>): <concise imperative summary>` (e.g., `feat(diagnosis): ...`, `fix(document): ...`, `docs(specs): ...`), keeping the subject line under 72 characters. Commit bodies should state factual behavior changes, constraints, and rationale objectively.
+
 ## Domain boundaries
 
 - `device/`: device categories, models, profile versions, protocol specs, points, basic capabilities, capability bindings, generated commands.
